@@ -29,6 +29,9 @@ const DEFAULT_CONFIG = {
   hostUrl: "",
   providerType: "",
   startAppPage: "",
+  countryCode: "",
+  phoneNumber: "",
+  lang: "",
 
   showBackButton: false,
   disableAddCard: false,
@@ -233,6 +236,27 @@ const FIELD_DEFS = [
     kind: "select",
     valueText: (v, cfg) =>
       (cfg.mode === "TokensMode" || cfg.mode === "LoginMode") && v ? v : "",
+  },
+
+  {
+    prop: "countryCode",
+    inputId: "countryCode",
+    valueId: "countryCodeValue",
+    kind: "text",
+    trim: true,
+  },
+  {
+    prop: "phoneNumber",
+    inputId: "phoneNumber",
+    valueId: "phoneNumberValue",
+    kind: "text",
+    trim: true,
+  },
+  {
+    prop: "lang",
+    inputId: "lang",
+    valueId: "langValue",
+    kind: "select",
   },
 
   {

@@ -103,6 +103,9 @@
     hostUrl: "",
     redirectUrl: "",
     startAppPage: "",
+    countryCode: "",
+    phoneNumber: "",
+    lang: "",
     refId: "",
     providerType: "",
     showBackButtonOnHomePage: false,
@@ -179,6 +182,11 @@
       config.redirectUrl = params.redirectUrl;
     if (params.startAppPage !== undefined)
       config.startAppPage = params.startAppPage;
+    if (params.countryCode !== undefined)
+      config.countryCode = params.countryCode;
+    if (params.phoneNumber !== undefined)
+      config.phoneNumber = params.phoneNumber;
+    if (params.lang !== undefined) config.lang = params.lang;
     if (params.refId !== undefined) config.refId = params.refId;
     if (params.showBackButtonOnHomePage !== undefined) {
       config.showBackButtonOnHomePage = !!params.showBackButtonOnHomePage;
@@ -279,6 +287,9 @@
       hostUrl: config.hostUrl,
       redirectUrl: config.redirectUrl,
       startAppPage: config.startAppPage,
+      countryCode: config.countryCode,
+      phoneNumber: config.phoneNumber,
+      lang: config.lang,
       refId: config.refId,
       showBackButtonOnHomePage: config.showBackButtonOnHomePage,
       disableAddCard: config.disableAddCard,

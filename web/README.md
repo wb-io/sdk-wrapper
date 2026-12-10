@@ -73,6 +73,9 @@ wbExchangeSdk.setup({
 | `providerType`            | string    | Тип провайдера                                |
 | `redirectUrl`             | string    | URL перенаправления после завершения          |
 | `startAppPage`            | string    | Стартовая страница (например, `'/account/payments'`) |
+| `countryCode`             | string    | Код страны для экрана регистрации: ISO-2 (`'BY'`) или диал-код (`'+375'`) |
+| `phoneNumber`             | string    | Автозаполнение телефона на экране регистрации (например, `'+375291234567'`) |
+| `lang`                    | string    | Язык SDK (`'ru'` / `'en'`); игнорируется, если пользователь сам сменил язык в SDK |
 | `showBackButtonOnHomePage`| boolean   | Показывать кнопку "Назад" на главной          |
 | `disableAddCard`          | boolean   | Скрыть возможность добавления карт            |
 | `isAuthAgent`             | boolean   | Режим агента авторизации                      |

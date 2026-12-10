@@ -26,6 +26,9 @@ declare namespace wbExchangeSdk {
     providerType?: string;
     redirectUrl?: string;
     startAppPage?: string;
+    countryCode?: string;
+    phoneNumber?: string;
+    lang?: string;
     showBackButtonOnHomePage?: boolean;
     disableAddCard?: boolean;
     isAuthAgent?: boolean;

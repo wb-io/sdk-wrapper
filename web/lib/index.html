@@ -174,6 +174,34 @@
                 <option value="/signin">Авторизация</option>
               </select>
             </div>
+            <div class="field">
+              <label for="countryCode">countryCode</label>
+              <input
+                type="text"
+                id="countryCode"
+                name="countryCode"
+                placeholder="BY или +375"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="phoneNumber">phoneNumber</label>
+              <input
+                type="text"
+                id="phoneNumber"
+                name="phoneNumber"
+                placeholder="+375291234567"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="lang">lang</label>
+              <select id="lang" class="dropdown" autocomplete="off">
+                <option value="">— Не выбрано —</option>
+                <option value="ru">ru</option>
+                <option value="en">en</option>
+              </select>
+            </div>
             <label for="showBackButton">
               <input
                 type="checkbox"
@@ -285,6 +313,9 @@
   <b>providerType</b>: <span id="providerTypeValue"></span>,
   <b>redirectUrl</b>: <span id="redirectUrlValue"></span>,
   <b>startAppPage</b>: <span id="startAppPageValue"></span>,
+  <b>countryCode</b>: <span id="countryCodeValue"></span>,
+  <b>phoneNumber</b>: <span id="phoneNumberValue"></span>,
+  <b>lang</b>: <span id="langValue"></span>,
   <b>showBackButtonOnHomePage</b>: <span id="showBackButtonValue"></span>,
   <b>isBitcash</b>: <span id="isBitcashValue"></span>,
   <b>disableAddCard</b>: <span id="disableAddCardValue"></span>,
@@ -364,6 +395,9 @@
             hostUrl: config.hostUrl,
             providerType: config.providerType,
             redirectUrl: config.redirectUrl,
+            countryCode: config.countryCode,
+            phoneNumber: config.phoneNumber,
+            lang: config.lang,
             showBackButtonOnHomePage: config.showBackButton,
             disableAddCard: config.disableAddCard,
             isAuthAgent: config.isAuthAgent,
