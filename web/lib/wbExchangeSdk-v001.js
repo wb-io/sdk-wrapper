@@ -41,7 +41,7 @@
           console.info({ tg, url });
         }
         tg.ready();
-        tg.showConfirm("Перейти к оплате", (ok) => {
+        tg.showConfirm("Перейти", (ok) => {
           if (!ok) return;
           if (isDebug) {
             console.info("openLink work");
